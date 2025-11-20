@@ -1,0 +1,1 @@
+<visualizations><visualization-list name="ajax" show-in-web="true" view-mode="51"><visualization attribute-minimum="1" desc="JsonTimeLine" drop-zones="plugins.JsonTimeLine.JsonTimeLineDropZones" editor-model="plugins.JsonTimeLine.JsonTimeLineEditorModel" is-mojo="true" metric-minimum="0" scope="19" style-name="JsonTimeLine" widget-type="7" /></visualization-list></visualizations>
